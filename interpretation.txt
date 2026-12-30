@@ -1,0 +1,41 @@
+
+# BREAST CANCER DATASET ANALYSIS
+
+## 1. Biological Question
+Which cell nucleus measurements differ between
+benign and malignant breast tumours?
+
+## 2. Dataset Description
+Dataset: Wisconsin Breast Cancer Diagnostic Dataset.
+Total samples: 569.
+Total numerical features: 30.
+
+## 3. Statistical Methods
+Mann-Whitney U test was used to compare
+benign and malignant tumour groups.
+
+Benjamini-Hochberg FDR correction was applied
+to control multiple testing.
+
+## 4. Results
+Total features tested: 30.
+Significant features after FDR correction: 27
+
+## 5. Biological Interpretation
+The analysis identifies differences in cell nucleus
+measurements between benign and malignant groups.
+Statistically significant features may be associated
+with tumour diagnosis.
+
+## 6. Limitations
+1. This is an observational dataset.
+2. Association does not prove causation.
+3. The dataset has a limited sample size.
+4. Possible confounding factors were not fully controlled.
+5. Further validation is required.
+
+## 7. Conclusion
+Statistical analysis was performed on 30 cell nucleus
+features using the Mann-Whitney U test and FDR correction.
+The results identify features that differ between
+benign and malignant breast tumour groups.
